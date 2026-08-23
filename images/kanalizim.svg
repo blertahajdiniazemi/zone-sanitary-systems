@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<defs>
+  <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#102124"/>
+    <stop offset="100%" stop-color="#081416"/>
+  </linearGradient>
+  <radialGradient id="w3" cx="28%" cy="18%" r="70%">
+    <stop offset="0%" stop-color="#27BFC4" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#27BFC4" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="p3" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0v24" fill="none" stroke="#78DDE0" stroke-opacity="0.055" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="640" height="360" fill="url(#g3)"/>
+<rect width="640" height="360" fill="url(#p3)"/>
+<rect width="640" height="360" fill="url(#w3)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M446 42v250" stroke="#78DDE0" stroke-width="1.8"/>
+<path d="M436 52l10-12 10 12" stroke="#78DDE0" stroke-width="1.5"/>
+<path d="M118 118h268l60 26" stroke="rgba(241,250,250,0.20)" stroke-width="1.6"/>
+<path d="M118 186h268l60 26" stroke="rgba(241,250,250,0.20)" stroke-width="1.6"/>
+<path d="M160 250h226l60 20" stroke="rgba(241,250,250,0.20)" stroke-width="1.6"/>
+<path d="M118 118v18a14 14 0 0 0 28 0v-10" stroke="rgba(241,250,250,0.20)" stroke-width="1.5"/>
+<path d="M118 186v18a14 14 0 0 0 28 0v-10" stroke="rgba(241,250,250,0.20)" stroke-width="1.5"/>
+<path d="M160 250v18a14 14 0 0 0 28 0v-10" stroke="rgba(241,250,250,0.20)" stroke-width="1.5"/>
+<path d="M96 94h44v-8h-44z" stroke="rgba(241,250,250,0.20)" stroke-width="1.4"/>
+<path d="M96 162h44v-8h-44z" stroke="rgba(241,250,250,0.20)" stroke-width="1.4"/>
+<path d="M138 226h44v-8h-44z" stroke="rgba(241,250,250,0.20)" stroke-width="1.4"/>
+<path d="M118 94L118 118" stroke="rgba(241,250,250,0.10)" stroke-width="1.2"/>
+<path d="M118 162L118 186" stroke="rgba(241,250,250,0.10)" stroke-width="1.2"/>
+<path d="M160 226L160 250" stroke="rgba(241,250,250,0.10)" stroke-width="1.2"/>
+<path d="M446 292h132" stroke="#27BFC4" stroke-width="1.8"/>
+<circle cx="446" cy="292" r="4" fill="#27BFC4"/>
+<rect x="380" y="112" width="12" height="12" fill="#27BFC4" stroke="#27BFC4" stroke-width="1.4" transform="rotate(45 386 118)"/>
+<rect x="380" y="180" width="12" height="12" fill="#27BFC4" stroke="#27BFC4" stroke-width="1.4" transform="rotate(45 386 186)"/>
+<rect x="380" y="244" width="12" height="12" fill="#27BFC4" stroke="#27BFC4" stroke-width="1.4" transform="rotate(45 386 250)"/>
+<path d="M470 312h84" stroke="#78DDE0" stroke-width="1.2"/>
+<path d="M548 308l8 4-8 4" stroke="#78DDE0" stroke-width="1.2"/>
+</g><text x="470" y="328" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.4" fill="#78DDE0" fill-opacity="0.62">PJERRËSI</text><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+</g><text x="408" y="40" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.4" fill="#78DDE0" fill-opacity="0.62">VENTILIM</text><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+</g>
+<text x="34" y="332" font-family="ui-monospace, monospace" font-size="11"
+      letter-spacing="2.2" fill="#78DDE0" fill-opacity="0.5">KANALIZIM / SHKARKIM DHE VENTILIM</text>
+<rect x="0.5" y="0.5" width="639" height="359" fill="none"
+      stroke="#78DDE0" stroke-opacity="0.12"/>
+</svg>

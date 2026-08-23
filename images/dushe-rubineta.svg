@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<defs>
+  <linearGradient id="g6" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#102124"/>
+    <stop offset="100%" stop-color="#081416"/>
+  </linearGradient>
+  <radialGradient id="w6" cx="28%" cy="18%" r="70%">
+    <stop offset="0%" stop-color="#27BFC4" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#27BFC4" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="p6" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0v24" fill="none" stroke="#78DDE0" stroke-opacity="0.055" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="640" height="360" fill="url(#g6)"/>
+<rect width="640" height="360" fill="url(#p6)"/>
+<rect width="640" height="360" fill="url(#w6)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="56" y="54" width="300" height="248" rx="2" fill="none" stroke="rgba(241,250,250,0.10)" stroke-width="1.4"/>
+<rect x="120" y="152" width="96" height="66" rx="5" fill="none" stroke="#27BFC4" stroke-width="1.6"/>
+<circle cx="168" cy="185" r="14" fill="none" stroke="#27BFC4" stroke-width="1.4"/>
+<path d="M168 185L180 176" stroke="#27BFC4" stroke-width="1.5"/>
+<path d="M140 152L140 96" stroke="#78DDE0" stroke-width="1.4"/>
+<path d="M196 152L196 96" stroke="#78DDE0" stroke-width="1.4"/>
+<path d="M120 96L216 96" stroke="#78DDE0" stroke-width="1.4"/>
+<path d="M216 96L286 96" stroke="rgba(241,250,250,0.20)" stroke-width="1.6"/>
+<rect x="268" y="90" width="76" height="12" rx="3" fill="none" stroke="rgba(241,250,250,0.20)" stroke-width="1.6"/>
+<path d="M276 106L276 176" stroke="#78DDE0" stroke-width="1.0"/>
+<path d="M291 106L291 190" stroke="#78DDE0" stroke-width="1.0"/>
+<path d="M306 106L306 176" stroke="#78DDE0" stroke-width="1.0"/>
+<path d="M321 106L321 190" stroke="#78DDE0" stroke-width="1.0"/>
+<path d="M336 106L336 176" stroke="#78DDE0" stroke-width="1.0"/>
+<rect x="250" y="286" width="116" height="10" rx="2" fill="none" stroke="#27BFC4" stroke-width="1.5"/>
+<path d="M258 288L258 294" stroke="#27BFC4" stroke-width="1.0"/>
+<path d="M272 288L272 294" stroke="#27BFC4" stroke-width="1.0"/>
+<path d="M286 288L286 294" stroke="#27BFC4" stroke-width="1.0"/>
+<path d="M300 288L300 294" stroke="#27BFC4" stroke-width="1.0"/>
+<path d="M314 288L314 294" stroke="#27BFC4" stroke-width="1.0"/>
+<path d="M328 288L328 294" stroke="#27BFC4" stroke-width="1.0"/>
+<path d="M342 288L342 294" stroke="#27BFC4" stroke-width="1.0"/>
+<path d="M356 288L356 294" stroke="#27BFC4" stroke-width="1.0"/>
+<path d="M40 302L600 302" stroke="rgba(241,250,250,0.10)" stroke-width="1.4"/>
+<path d="M448 246v-56a26 26 0 0 1 26-26h44" stroke="rgba(241,250,250,0.20)" stroke-width="1.8"/>
+<path d="M430 246L466 246" stroke="rgba(241,250,250,0.20)" stroke-width="1.8"/>
+<path d="M474 164v-14" stroke="#27BFC4" stroke-width="1.6"/>
+<rect x="467" y="135" width="14" height="14" fill="#27BFC4" stroke="#27BFC4" stroke-width="1.4" transform="rotate(45 474 142)"/>
+<path d="M518 164L518 178" stroke="#78DDE0" stroke-width="1.3"/>
+</g><text x="120" y="240" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.4" fill="#78DDE0" fill-opacity="0.62">BATERI E FSHEHUR</text><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+</g><text x="250" y="316" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.4" fill="#78DDE0" fill-opacity="0.62">RRJEDHËSE LINEARE</text><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+</g><text x="428" y="274" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.4" fill="#78DDE0" fill-opacity="0.62">RUBINETË</text><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+</g>
+<text x="34" y="332" font-family="ui-monospace, monospace" font-size="11"
+      letter-spacing="2.2" fill="#78DDE0" fill-opacity="0.5">DUSHE &amp; RUBINETA</text>
+<rect x="0.5" y="0.5" width="639" height="359" fill="none"
+      stroke="#78DDE0" stroke-opacity="0.12"/>
+</svg>

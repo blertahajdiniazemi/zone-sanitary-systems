@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<defs>
+  <linearGradient id="g8" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#102124"/>
+    <stop offset="100%" stop-color="#081416"/>
+  </linearGradient>
+  <radialGradient id="w8" cx="28%" cy="18%" r="70%">
+    <stop offset="0%" stop-color="#27BFC4" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#27BFC4" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="p8" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0v24" fill="none" stroke="#78DDE0" stroke-opacity="0.055" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="640" height="360" fill="url(#g8)"/>
+<rect width="640" height="360" fill="url(#p8)"/>
+<rect width="640" height="360" fill="url(#w8)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 178L268 178" stroke="rgba(241,250,250,0.20)" stroke-width="2.0"/>
+<path d="M372 178L600 178" stroke="rgba(241,250,250,0.20)" stroke-width="2.0"/>
+<path d="M268 178L372 178" stroke="#27BFC4" stroke-width="2.0"/>
+<rect x="276" y="152" width="88" height="52" rx="8" fill="none" stroke="#27BFC4" stroke-width="1.7"/>
+<path d="M298 152L298 204" stroke="#27BFC4" stroke-width="1.3"/>
+<path d="M342 152L342 204" stroke="#27BFC4" stroke-width="1.3"/>
+<circle cx="298" cy="146" r="3.4" fill="#27BFC4"/>
+<circle cx="342" cy="146" r="3.4" fill="#27BFC4"/>
+<circle cx="298" cy="210" r="3.4" fill="#27BFC4"/>
+<circle cx="342" cy="210" r="3.4" fill="#27BFC4"/>
+<circle cx="320" cy="178" r="84" fill="none" stroke="#78DDE0" stroke-width="1.2"/>
+<circle cx="320" cy="178" r="112" fill="none" stroke="#78DDE0" stroke-width="1.0"/>
+<rect x="181" y="171" width="14" height="14" fill="#27BFC4" stroke="#27BFC4" stroke-width="1.4" transform="rotate(45 188 178)"/>
+<rect x="445" y="171" width="14" height="14" fill="#27BFC4" stroke="#27BFC4" stroke-width="1.4" transform="rotate(45 452 178)"/>
+<path d="M188 178L188 118" stroke="rgba(241,250,250,0.10)" stroke-width="1.2"/>
+<path d="M452 178L452 238" stroke="rgba(241,250,250,0.10)" stroke-width="1.2"/>
+</g><text x="150" y="106" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.4" fill="#78DDE0" fill-opacity="0.62">KONTROLL</text><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+</g><text x="414" y="258" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.4" fill="#78DDE0" fill-opacity="0.62">KONTROLL</text><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+</g><text x="276" y="138" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.4" fill="#78DDE0" fill-opacity="0.62">RIPARIM</text><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+</g>
+<text x="34" y="332" font-family="ui-monospace, monospace" font-size="11"
+      letter-spacing="2.2" fill="#78DDE0" fill-opacity="0.5">RIPARIME &amp; ZHBLLOKIME</text>
+<rect x="0.5" y="0.5" width="639" height="359" fill="none"
+      stroke="#78DDE0" stroke-opacity="0.12"/>
+</svg>

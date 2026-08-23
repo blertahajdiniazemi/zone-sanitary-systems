@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zone Sanitary Systems — Instalime sanitare dhe hidraulike</title>
+<meta name="description" content="Zone Group Sanitary Systems — instalime sanitare dhe hidraulike, ujësjellës, kanalizim, tubacione, WC, lavamanë, dushe, rubineta, bojlerë, zhbllokime, riparime, mirëmbajtje dhe renovime sanitare në Kosovë.">
+<meta name="theme-color" content="#081416">
+<meta property="og:title" content="Zone Sanitary Systems — Instalime sanitare dhe hidraulike">
+<meta property="og:description" content="Instalime sanitare dhe hidraulike, ujësjellës, kanalizim, bojlerë, zhbllokime, riparime dhe renovime për shtëpi, biznese dhe ndërtesa moderne.">
+<meta property="og:locale" content="sq_AL">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Outfit:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className += " js";</script>
+</head>
+<body>
+
+<!-- ============================================================
+     Ambient field. Three deep masses on unequal cycles, plus a
+     technical grid that fades out below the fold. Deliberately
+     quiet: the brief warns against flooding the page in turquoise.
+     ============================================================ -->
+<div class="field" aria-hidden="true">
+  <span class="field__mass field__mass--a"></span>
+  <span class="field__mass field__mass--b"></span>
+  <span class="field__mass field__mass--c"></span>
+  <span class="field__grid"></span>
+  <span class="field__grain"></span>
+</div>
+
+<div class="wake" id="wake" aria-hidden="true"></div>
+
+<!-- ============================================================
+     Signature: the pressure column. Fills as you scroll; the head
+     overshoots and settles the way a line does when a valve shuts.
+     ============================================================ -->
+<div class="column" aria-hidden="true">
+  <span class="column__label">RRJEDHA</span>
+  <div class="column__tube">
+    <div class="column__fill" id="columnFill">
+      <svg class="column__head" viewBox="0 0 40 10" preserveAspectRatio="none">
+        <path id="headPath" d="M0 5 q10 -4 20 0 t20 0 V10 H0 Z" fill="currentColor"/>
+      </svg>
+    </div>
+    <span class="column__ticks"></span>
+  </div>
+  <span class="column__readout" id="columnReadout">00</span>
+</div>
+
+<!-- SVG symbols reused across the page -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 0 0 6.5 6.5L17 13l4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2 2 2 0 0 1 6 3z"/>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 12h15M13 6l6 6-6 6"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+    <path d="M5 5l14 14M19 5L5 19"/>
+  </symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/>
+  </symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.2A8.5 8.5 0 1 1 21 11.5z"/>
+  </symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/>
+  </symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>
+  </symbol>
+</svg>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a class="wordmark" href="#top" aria-label="Zone Sanitary Systems">
+      <span class="wordmark__zone">ZONE</span>
+      <span class="wordmark__valve" aria-hidden="true"></span>
+      <span class="wordmark__rest">SANITARY SYSTEMS</span>
+    </a>
+
+    <nav class="topbar__nav" id="mainNav" aria-label="Navigimi kryesor">
+      <a class="navlink" href="#top">Ballina</a>
+      <a class="navlink" href="#sherbimet">Shërbimet</a>
+      <a class="navlink" href="#sistemi">Sistemi</a>
+      <a class="navlink" href="#renovime">Renovime</a>
+      <a class="navlink" href="#objektet">Objektet</a>
+      <a class="navlink" href="#procesi">Procesi</a>
+      <a class="navlink" href="#kontakt">Kontakt</a>
+    </nav>
+
+    <div class="topbar__actions">
+      <a class="callbtn" href="tel:CALL_PHONE_DIGITS">
+        <svg class="callbtn__icon" aria-hidden="true"><use href="#i-phone"/></svg>
+        <span class="callbtn__text">
+          <span class="callbtn__label">Telefono direkt</span>
+          <span class="callbtn__number" id="topbarPhone">—</span>
+        </span>
+      </a>
+      <button class="burger" id="burger" type="button" aria-label="Hap menynë" aria-expanded="false" aria-controls="drawer">
+        <span class="burger__bars" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="drawer" id="drawer">
+    <div class="drawer__inner">
+      <a href="#sherbimet">Shërbimet</a>
+      <a href="#sistemi">Nga furnizimi te shkarkimi</a>
+      <a href="#objekte-te-reja">Objekte të reja</a>
+      <a href="#servis">Riparime &amp; servis</a>
+      <a href="#renovime">Renovime sanitare</a>
+      <a href="#objektet">Për çdo lloj objekti</a>
+      <a href="#procesi">Si funksionon</a>
+      <a href="#kontakt">Kërko ofertë</a>
+    </div>
+  </div>
+</header>
+
+<!-- ===========================================================
+     HERO
+     =========================================================== -->
+<section class="hero" id="top">
+  <div class="hero__inner">
+    <div class="hero__col">
+      <p class="eyebrow surface" data-delay="0">Instalime sanitare &amp; hidraulike</p>
+
+      <h1 class="hero__title surface" data-delay="1">
+        <span class="hero__line">Ujë, funksion</span>
+        <span class="hero__line">dhe siguri</span>
+        <span class="hero__line hero__line--flow">në çdo instalim.</span>
+      </h1>
+
+      <p class="hero__tagline surface" data-delay="2">
+        Instalime sanitare dhe hidraulike, ujësjellës, kanalizim, bojlerë, zhbllokime,
+        riparime dhe renovime për shtëpi, biznese dhe ndërtesa moderne.
+      </p>
+
+      <div class="hero__ctas surface" data-delay="3">
+        <a class="btn btn--primary" href="#kontakt" data-request="oferte">
+          <span class="btn__sweep" aria-hidden="true"></span>
+          Kërko ofertë
+        </a>
+        <a class="btn btn--ghost" href="#sherbimet">
+          Shiko shërbimet
+          <svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+
+      <dl class="hero__facts surface" data-delay="4">
+        <div class="fact"><dt>Fushëveprimi</dt><dd>Sanitari &amp; hidraulikë</dd></div>
+        <div class="fact"><dt>Objektet</dt><dd>Banim &amp; komerciale</dd></div>
+        <div class="fact"><dt>Mbulimi</dt><dd id="hero-coverage">—</dd></div>
+      </dl>
+    </div>
+
+    <!-- The system is the product, so the system is the image -->
+    <div class="schematic surface" data-delay="2" id="heroSchematic">
+      <div class="schematic__head">
+        <p class="schematic__title">Rrjedha e një sistemi</p>
+        <span class="schematic__meter">FURNIZIM → SHKARKIM</span>
+      </div>
+
+      <div class="schematic__stages">
+        <div class="stage">
+          <span class="stage__node" aria-hidden="true"></span>
+          <span class="stage__text">
+            <span class="stage__name">Furnizimi me ujë</span>
+            <span class="stage__note">Lidhja hyrëse dhe valvula kryesore</span>
+          </span>
+        </div>
+        <div class="stage">
+          <span class="stage__node" aria-hidden="true"></span>
+          <span class="stage__text">
+            <span class="stage__name">Tubacionet</span>
+            <span class="stage__note">Rrugëtim, fiksim dhe izolim</span>
+          </span>
+        </div>
+        <div class="stage">
+          <span class="stage__node" aria-hidden="true"></span>
+          <span class="stage__text">
+            <span class="stage__name">Pajisjet sanitare</span>
+            <span class="stage__note">WC, lavaman, dush, kuzhinë</span>
+          </span>
+        </div>
+        <div class="stage">
+          <span class="stage__node" aria-hidden="true"></span>
+          <span class="stage__text">
+            <span class="stage__name">Kanalizimi</span>
+            <span class="stage__note">Shkarkim, pjerrësi dhe ventilim</span>
+          </span>
+        </div>
+      </div>
+
+      <p class="schematic__foot">
+        Çdo hallkë varet nga e mëparshmja. Ne punojmë në të katërta, jo vetëm te pajisja e fundit.
+      </p>
+    </div>
+  </div>
+</section>
+
+<div class="joint" aria-hidden="true"><div class="joint__run">
+  <span class="joint__a"></span><span class="joint__b"></span>
+  <span class="joint__flow"></span><span class="joint__valve"></span>
+</div></div>
+
+<!-- ===========================================================
+     SHËRBIMET
+     =========================================================== -->
+<section class="band" id="sherbimet">
+  <div class="shell">
+    <div class="section-head section-head--split">
+      <div>
+        <p class="eyebrow surface">Shërbimet tona</p>
+        <h2 class="section-title surface" data-delay="1">Nga tubacioni te detaji final.</h2>
+      </div>
+      <p class="section-lede surface" data-delay="2">
+        Punojmë në të gjithë zinxhirin e një sistemi sanitar — furnizim, shpërndarje,
+        pajisje dhe shkarkim. Zgjidhni një shërbim për të parë çfarë përfshin.
+      </p>
+    </div>
+
+    <div class="cards" id="servicesGrid"><!-- ndërtohet nga script.js --></div>
+  </div>
+</section>
+
+<div class="joint joint--rev" aria-hidden="true"><div class="joint__run">
+  <span class="joint__a"></span><span class="joint__b"></span>
+  <span class="joint__flow"></span><span class="joint__valve"></span>
+</div></div>
+
+<!-- ===========================================================
+     NGA FURNIZIMI TE SHKARKIMI
+     =========================================================== -->
+<section class="band band--tinted" id="sistemi">
+  <div class="shell">
+    <div class="section-head section-head--split">
+      <div>
+        <p class="eyebrow surface">Nga furnizimi te shkarkimi</p>
+        <h2 class="section-title surface" data-delay="1">Një sistem, gjashtë hallka.</h2>
+      </div>
+      <p class="section-lede surface" data-delay="2">
+        Kur diçka nuk funksionon në banjo ose kuzhinë, shkaku rrallë ndodhet aty ku shihet.
+        Ky është rendi sipas të cilit e kontrollojmë dhe e ndërtojmë çdo sistem.
+      </p>
+    </div>
+
+    <div class="rail rail--six" id="systemRail"><!-- ndërtohet nga script.js --></div>
+  </div>
+</section>
+
+<div class="joint" aria-hidden="true"><div class="joint__run">
+  <span class="joint__a"></span><span class="joint__b"></span>
+  <span class="joint__flow"></span><span class="joint__valve"></span>
+</div></div>
+
+<!-- ===========================================================
+     OBJEKTE TË REJA
+     =========================================================== -->
+<section class="band" id="objekte-te-reja">
+  <div class="shell">
+    <div class="section-head section-head--split">
+      <div>
+        <p class="eyebrow surface">Instalime për objekte të reja</p>
+        <h2 class="section-title surface" data-delay="1">Rrugët e tubave vendosen para mureve.</h2>
+      </div>
+      <p class="section-lede surface" data-delay="2">
+        Në një objekt të ri, koha më e mirë për të zgjidhur një problem sanitar është
+        para se ai të mbulohet me suva dhe pllaka. Prandaj planifikimi dhe testimi
+        vijnë përpara, jo në fund.
+      </p>
+    </div>
+
+    <div class="rail rail--six" id="newBuildRail"><!-- ndërtohet nga script.js --></div>
+  </div>
+</section>
+
+<div class="joint joint--rev" aria-hidden="true"><div class="joint__run">
+  <span class="joint__a"></span><span class="joint__b"></span>
+  <span class="joint__flow"></span><span class="joint__valve"></span>
+</div></div>
+
+<!-- ===========================================================
+     RIPARIME & SERVIS
+     =========================================================== -->
+<section class="band" id="servis">
+  <div class="shell">
+    <div class="repairs">
+      <div>
+        <p class="eyebrow surface">Riparime &amp; servis</p>
+        <h2 class="section-title surface" data-delay="1">Diagnostikim i saktë para riparimit.</h2>
+        <p class="section-lede surface" data-delay="2">
+          Shumica e problemeve sanitare tregojnë simptomën në një vend dhe kanë shkakun
+          në një tjetër. Ne fillojmë duke gjetur burimin, pastaj riparojmë — jo anasjelltas.
+        </p>
+        <div class="hero__ctas surface" data-delay="3" style="margin: 30px 0 0;">
+          <a class="btn btn--primary" href="#kontakt" data-request="servis">
+            <span class="btn__sweep" aria-hidden="true"></span>
+            Kërko servis
+          </a>
+          <a class="btn btn--quiet" href="tel:CALL_PHONE_DIGITS">
+            <svg class="btn__icon" aria-hidden="true"><use href="#i-phone"/></svg>
+            <span id="repairPhone">—</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="surface" data-delay="2">
+        <p class="field-label">Probleme që trajtojmë rregullisht</p>
+        <ul class="issues" id="issuesList"><!-- ndërtohet nga script.js --></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="joint" aria-hidden="true"><div class="joint__run">
+  <span class="joint__a"></span><span class="joint__b"></span>
+  <span class="joint__flow"></span><span class="joint__valve"></span>
+</div></div>
+
+<!-- ===========================================================
+     RENOVIME
+     =========================================================== -->
+<section class="band band--tinted" id="renovime">
+  <div class="shell">
+    <div class="section-head section-head--split">
+      <div>
+        <p class="eyebrow surface">Renovime sanitare</p>
+        <h2 class="section-title surface" data-delay="1">Nga instalimet e vjetra te një sistem modern dhe funksional.</h2>
+      </div>
+      <p class="section-lede surface" data-delay="2">
+        Renovimi i një banjoje nuk është vetëm ndërrim pllakash. Nën to ka tubacione që
+        shpesh janë më të vjetra se pajisjet, dhe pika që nuk përputhen me mënyrën si
+        përdoret hapësira sot.
+      </p>
+    </div>
+
+    <div class="rail rail--six" id="renovationRail"><!-- ndërtohet nga script.js --></div>
+  </div>
+</section>
+
+<div class="joint joint--rev" aria-hidden="true"><div class="joint__run">
+  <span class="joint__a"></span><span class="joint__b"></span>
+  <span class="joint__flow"></span><span class="joint__valve"></span>
+</div></div>
+
+<!-- ===========================================================
+     OBJEKTET
+     =========================================================== -->
+<section class="band" id="objektet">
+  <div class="shell">
+    <div class="section-head section-head--split">
+      <div>
+        <p class="eyebrow surface">Për çdo lloj objekti</p>
+        <h2 class="section-title surface" data-delay="1">Një banesë dhe një hotel nuk trajtohen njësoj.</h2>
+      </div>
+      <p class="section-lede surface" data-delay="2">
+        Numri i pikave sanitare, intensiteti i përdorimit dhe qasja për mirëmbajtje
+        ndryshojnë nga objekti në objekt. Zgjidhja duhet të ndjekë objektin.
+      </p>
+    </div>
+
+    <div class="tiles" id="buildingTiles"><!-- ndërtohet nga script.js --></div>
+  </div>
+</section>
+
+<div class="joint" aria-hidden="true"><div class="joint__run">
+  <span class="joint__a"></span><span class="joint__b"></span>
+  <span class="joint__flow"></span><span class="joint__valve"></span>
+</div></div>
+
+<!-- ===========================================================
+     PSE ZONE
+     =========================================================== -->
+<section class="band band--tight" id="pse">
+  <div class="shell">
+    <div class="section-head section-head--split">
+      <div>
+        <p class="eyebrow surface">Pse Zone Sanitary Systems</p>
+        <h2 class="section-title surface" data-delay="1">Rrjedhje. Funksion. Precizion. Besueshmëri.</h2>
+      </div>
+      <p class="section-lede surface" data-delay="2">
+        Nuk premtojmë që asgjë nuk prishet kurrë. Premtojmë instalime të organizuara,
+        të testuara dhe të arritshme — që kur duhet ndërhyrë, ndërhyrja të jetë e vogël.
+      </p>
+    </div>
+
+    <div class="tiles" id="reasonTiles"><!-- ndërtohet nga script.js --></div>
+  </div>
+</section>
+
+<div class="joint joint--rev" aria-hidden="true"><div class="joint__run">
+  <span class="joint__a"></span><span class="joint__b"></span>
+  <span class="joint__flow"></span><span class="joint__valve"></span>
+</div></div>
+
+<!-- ===========================================================
+     PROCESI
+     =========================================================== -->
+<section class="band" id="procesi">
+  <div class="shell">
+    <div class="section-head section-head--split">
+      <div>
+        <p class="eyebrow surface">Si funksionon</p>
+        <h2 class="section-title surface" data-delay="1">Tetë hapa, nga telefonata te dorëzimi.</h2>
+      </div>
+      <p class="section-lede surface" data-delay="2">
+        I njëjti rend ndiqet për një rubinetë që pikon dhe për një objekt të tërë —
+        ndryshon vetëm shkalla.
+      </p>
+    </div>
+
+    <ol class="steps" id="stepsList"><!-- ndërtohet nga script.js --></ol>
+  </div>
+</section>
+
+<div class="joint" aria-hidden="true"><div class="joint__run">
+  <span class="joint__a"></span><span class="joint__b"></span>
+  <span class="joint__flow"></span><span class="joint__valve"></span>
+</div></div>
+
+<!-- ===========================================================
+     KËRKO OFERTË / SERVIS
+     =========================================================== -->
+<section class="band" id="kontakt">
+  <div class="shell">
+    <div class="quote surface">
+      <div class="quote__aside">
+        <h2 class="quote__title">Kërko ofertë ose servis</h2>
+        <p class="quote__note">
+          Tregoni çfarë ju nevojitet dhe ku ndodhet objekti. Kërkesa juaj përgatitet
+          këtu dhe dërgohet me WhatsApp ose email — pa llogari dhe pa pritje.
+        </p>
+
+        <div class="quote__contact">
+          <p class="quote__row">
+            <svg aria-hidden="true"><use href="#i-phone"/></svg>
+            <a href="tel:CALL_PHONE_DIGITS" id="quotePhone">—</a>
+          </p>
+          <p class="quote__row">
+            <svg aria-hidden="true"><use href="#i-mail"/></svg>
+            <a href="#" id="quoteEmail">—</a>
+          </p>
+          <p class="quote__row">
+            <svg aria-hidden="true"><use href="#i-pin"/></svg>
+            <span id="quoteCoverage">—</span>
+          </p>
+          <p class="quote__row">
+            <svg aria-hidden="true"><use href="#i-clock"/></svg>
+            <span id="quoteHours">—</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="quote__form">
+        <div class="field-group">
+          <span class="field-label" id="requestLabel">Lloji i kërkesës</span>
+          <div class="switch" role="group" aria-labelledby="requestLabel">
+            <button class="btn btn--primary" type="button" id="reqOferte" data-request="oferte" aria-pressed="true">
+              <span class="btn__sweep" aria-hidden="true"></span>
+              Kërko ofertë
+            </button>
+            <button class="btn btn--ghost" type="button" id="reqServis" data-request="servis" aria-pressed="false">
+              Kërko servis
+            </button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <span class="field-label" id="chipsLabel">Zgjidhni shërbimet që ju interesojnë</span>
+          <div class="chips" id="serviceChips" role="group" aria-labelledby="chipsLabel"></div>
+          <p class="field-error" id="errServices">Zgjidhni së paku një shërbim.</p>
+        </div>
+
+        <div class="field-group">
+          <div class="grid-2">
+            <div>
+              <label class="field-label" for="fName">Emri dhe mbiemri</label>
+              <input class="input" id="fName" type="text" autocomplete="name" placeholder="">
+              <p class="field-error" id="errName">Shkruani emrin tuaj.</p>
+            </div>
+            <div>
+              <label class="field-label" for="fPhone">Numri i telefonit</label>
+              <input class="input" id="fPhone" type="tel" autocomplete="tel" placeholder="">
+              <p class="field-error" id="errPhone">Shkruani një numër telefoni ku mund t'ju kontaktojmë.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <div class="grid-2">
+            <div>
+              <label class="field-label" for="fPlace">Qyteti ose lagjja</label>
+              <input class="input" id="fPlace" type="text" placeholder="">
+            </div>
+            <div>
+              <label class="field-label" for="fBuilding">Lloji i objektit</label>
+              <select class="select" id="fBuilding"></select>
+            </div>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="fMessage">Përshkruani shkurt punën ose problemin</label>
+          <textarea class="textarea" id="fMessage" placeholder="p.sh. Renovim i banjos — zëvendësim i tubacioneve, WC, lavaman dhe dush."></textarea>
+          <p class="field-error" id="errMessage">Shkruani dy fjalë për punën ose problemin.</p>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn btn--primary" type="button" id="sendWhatsapp">
+            <span class="btn__sweep" aria-hidden="true"></span>
+            <svg class="btn__icon" aria-hidden="true"><use href="#i-chat"/></svg>
+            Dërgo në WhatsApp
+          </button>
+          <button class="btn btn--ghost" type="button" id="sendEmail">
+            <svg class="btn__icon" aria-hidden="true"><use href="#i-mail"/></svg>
+            Dërgo me email
+          </button>
+        </div>
+
+        <p class="form-foot">
+          ose telefononi drejtpërdrejt —
+          <a href="tel:CALL_PHONE_DIGITS" id="formPhone">—</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <div>
+      <span class="wordmark">
+        <span class="wordmark__zone">ZONE</span>
+        <span class="wordmark__valve" aria-hidden="true"></span>
+        <span class="wordmark__rest">SANITARY SYSTEMS</span>
+      </span>
+      <p class="footer__blurb">
+        Instalime sanitare dhe hidraulike, sisteme të ujësjellësit dhe kanalizimit,
+        tubacione, pajisje sanitare, bojlerë, riparime, mirëmbajtje dhe renovime.
+      </p>
+    </div>
+
+    <div>
+      <p class="footer__head">Shërbimet</p>
+      <ul class="footer__list" id="footerServices"><!-- ndërtohet nga script.js --></ul>
+    </div>
+
+    <div>
+      <p class="footer__head">Kontakti</p>
+      <a class="footer__phone" href="tel:CALL_PHONE_DIGITS" id="footerPhone">
+        <svg aria-hidden="true"><use href="#i-phone"/></svg>
+        <span>—</span>
+      </a>
+      <ul class="footer__list" style="margin-top:16px">
+        <li><a href="#" id="footerEmail">—</a></li>
+        <li id="footerCoverage">—</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer__legal">
+    <span>Zone Group Sanitary Systems</span>
+    <span>Pjesë e Zone Group</span>
+  </div>
+</footer>
+
+<!-- Paneli i detajeve -->
+<div class="detail" id="detail" hidden>
+  <div class="detail__backdrop" data-close></div>
+  <div class="detail__panel" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+    <button class="detail__close" type="button" data-close aria-label="Mbyll">
+      <svg aria-hidden="true"><use href="#i-close"/></svg>
+    </button>
+    <div class="detail__scroll" id="detailBody"></div>
+  </div>
+</div>
+
+<script src="content.js"></script>
+<script src="script.js"></script>
+<script src="flow.js"></script>
+</body>
+</html>

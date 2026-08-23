@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<defs>
+  <linearGradient id="g11" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#102124"/>
+    <stop offset="100%" stop-color="#081416"/>
+  </linearGradient>
+  <radialGradient id="w11" cx="28%" cy="18%" r="70%">
+    <stop offset="0%" stop-color="#27BFC4" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#27BFC4" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="p11" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0v24" fill="none" stroke="#78DDE0" stroke-opacity="0.055" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="640" height="360" fill="url(#g11)"/>
+<rect width="640" height="360" fill="url(#p11)"/>
+<rect width="640" height="360" fill="url(#w11)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M320 46L320 268" stroke="#78DDE0" stroke-width="1.0" stroke-dasharray="5 7" stroke-opacity="0.4"/>
+<path d="M46 96h68l24 26h52l20-22h56" stroke="rgba(241,250,250,0.20)" stroke-width="1.9" stroke-opacity="0.85"/>
+<path d="M46 168h44l28 22h96l18-16h34" stroke="rgba(241,250,250,0.20)" stroke-width="1.9" stroke-opacity="0.85"/>
+<path d="M46 236h112l26-18h108" stroke="rgba(241,250,250,0.20)" stroke-width="1.9" stroke-opacity="0.85"/>
+<circle cx="138" cy="122" r="5" fill="none" stroke="#E2705F" stroke-width="1.3"/>
+<circle cx="190" cy="100" r="5" fill="none" stroke="#E2705F" stroke-width="1.3"/>
+<circle cx="118" cy="190" r="5" fill="none" stroke="#E2705F" stroke-width="1.3"/>
+<circle cx="184" cy="218" r="5" fill="none" stroke="#E2705F" stroke-width="1.3"/>
+<path d="M356 96h228" stroke="#27BFC4" stroke-width="1.8"/>
+<path d="M356 168h228" stroke="#27BFC4" stroke-width="1.8"/>
+<path d="M356 236h228" stroke="#78DDE0" stroke-width="1.8"/>
+<rect x="424" y="90" width="12" height="12" fill="#27BFC4" stroke="#27BFC4" stroke-width="1.4" transform="rotate(45 430 96)"/>
+<rect x="424" y="162" width="12" height="12" fill="#27BFC4" stroke="#27BFC4" stroke-width="1.4" transform="rotate(45 430 168)"/>
+<rect x="424" y="230" width="12" height="12" fill="#27BFC4" stroke="#27BFC4" stroke-width="1.4" transform="rotate(45 430 236)"/>
+<circle cx="584" cy="96" r="3.6" fill="#27BFC4"/>
+<circle cx="584" cy="168" r="3.6" fill="#27BFC4"/>
+<circle cx="584" cy="236" r="3.6" fill="#27BFC4"/>
+<path d="M262 292h116" stroke="#78DDE0" stroke-width="1.5"/>
+<path d="M370 286l10 6-10 6" stroke="#78DDE0" stroke-width="1.5"/>
+</g><text x="46" y="74" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.4" fill="#78DDE0" fill-opacity="0.62">GJENDJA EKZISTUESE</text><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+</g><text x="356" y="74" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.4" fill="#78DDE0" fill-opacity="0.62">INSTALIMET E REJA</text><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+</g>
+<text x="34" y="332" font-family="ui-monospace, monospace" font-size="11"
+      letter-spacing="2.2" fill="#78DDE0" fill-opacity="0.5">RENOVIME SANITARE</text>
+<rect x="0.5" y="0.5" width="639" height="359" fill="none"
+      stroke="#78DDE0" stroke-opacity="0.12"/>
+</svg>

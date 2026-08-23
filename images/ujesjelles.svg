@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<defs>
+  <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#102124"/>
+    <stop offset="100%" stop-color="#081416"/>
+  </linearGradient>
+  <radialGradient id="w2" cx="28%" cy="18%" r="70%">
+    <stop offset="0%" stop-color="#27BFC4" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#27BFC4" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="p2" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0v24" fill="none" stroke="#78DDE0" stroke-opacity="0.055" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="640" height="360" fill="url(#g2)"/>
+<rect width="640" height="360" fill="url(#p2)"/>
+<rect width="640" height="360" fill="url(#w2)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60 96L600 96" stroke="rgba(241,250,250,0.10)" stroke-width="1.2" stroke-dasharray="6 8"/>
+<path d="M60 168L600 168" stroke="rgba(241,250,250,0.10)" stroke-width="1.2" stroke-dasharray="6 8"/>
+<path d="M60 240L600 240" stroke="rgba(241,250,250,0.10)" stroke-width="1.2" stroke-dasharray="6 8"/>
+<path d="M34 292L128 292" stroke="#78DDE0" stroke-width="1.8"/>
+<circle cx="158" cy="292" r="26" fill="none" stroke="#27BFC4" stroke-width="1.5"/>
+<path d="M158 274L158 292" stroke="#27BFC4" stroke-width="1.4"/>
+<path d="M158 292L172 302" stroke="#27BFC4" stroke-width="1.4"/>
+<path d="M184 292L232 292" stroke="#78DDE0" stroke-width="1.8"/>
+<rect x="243" y="283" width="18" height="18" fill="#27BFC4" stroke="#27BFC4" stroke-width="1.4" transform="rotate(45 252 292)"/>
+<path d="M272 292L320 292" stroke="#78DDE0" stroke-width="1.8"/>
+<path d="M320 292h18a10 10 0 0 0 10-10V78" stroke="#78DDE0" stroke-width="1.8"/>
+<path d="M348 118h180" stroke="rgba(241,250,250,0.20)" stroke-width="1.5"/>
+<path d="M348 190h180" stroke="rgba(241,250,250,0.20)" stroke-width="1.5"/>
+<path d="M348 262h180" stroke="rgba(241,250,250,0.20)" stroke-width="1.5"/>
+<rect x="386" y="112" width="12" height="12" fill="#27BFC4" stroke="#27BFC4" stroke-width="1.4" transform="rotate(45 392 118)"/>
+<rect x="386" y="184" width="12" height="12" fill="#27BFC4" stroke="#27BFC4" stroke-width="1.4" transform="rotate(45 392 190)"/>
+<rect x="386" y="256" width="12" height="12" fill="#27BFC4" stroke="#27BFC4" stroke-width="1.4" transform="rotate(45 392 262)"/>
+<circle cx="528" cy="118" r="3.4" fill="#27BFC4"/>
+<circle cx="528" cy="190" r="3.4" fill="#27BFC4"/>
+<circle cx="528" cy="262" r="3.4" fill="#27BFC4"/>
+<path d="M528 118L528 136" stroke="rgba(241,250,250,0.20)" stroke-width="1.3"/>
+<path d="M528 190L528 208" stroke="rgba(241,250,250,0.20)" stroke-width="1.3"/>
+<path d="M528 262L528 280" stroke="rgba(241,250,250,0.20)" stroke-width="1.3"/>
+</g><text x="38" y="282" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.4" fill="#78DDE0" fill-opacity="0.62">HYRJA</text><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+</g><text x="132" y="254" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.4" fill="#78DDE0" fill-opacity="0.62">MATËSI</text><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+</g><text x="440" y="108" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.4" fill="#78DDE0" fill-opacity="0.62">DEGËZIMET</text><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+</g>
+<text x="34" y="332" font-family="ui-monospace, monospace" font-size="11"
+      letter-spacing="2.2" fill="#78DDE0" fill-opacity="0.5">UJËSJELLËS / LIDHJE DHE DISTRIBUIM</text>
+<rect x="0.5" y="0.5" width="639" height="359" fill="none"
+      stroke="#78DDE0" stroke-opacity="0.12"/>
+</svg>
