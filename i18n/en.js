@@ -411,6 +411,14 @@ window.ZGI18N && ZGI18N.add({
     "Përshkrimi:": "Description:",
     "Mbyll menynë": "Close menu"
   },
+  /* Form hints. A hint can share its label's Albanian words yet need
+     other English (label "Full name", hint "First and last name"),
+     so the hints are listed here for the placeholder only. */
+  attributes: {
+    placeholder: {
+      "Emri dhe mbiemri": "First and last name"
+    }
+  },
   /* Illustrations that contain Albanian words */
   assets: {
     "images/bojlere.svg": "images/en/bojlere.svg",
