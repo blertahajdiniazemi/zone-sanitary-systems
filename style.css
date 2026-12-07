@@ -1546,8 +1546,10 @@ img { display: block; max-width: 100%; }
 
 .select option { background: var(--surface); color: var(--text); }
 
+/* Form hints: muted but readable (5:1 on the field), same treatment
+   on every Zone Group form. */
 .input::placeholder,
-.textarea::placeholder { color: var(--text-faint); }
+.textarea::placeholder { color: #7B8687; opacity: 1; }
 
 .input:focus,
 .textarea:focus,
