@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<defs>
+  <linearGradient id="g9" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#102124"/>
+    <stop offset="100%" stop-color="#081416"/>
+  </linearGradient>
+  <radialGradient id="w9" cx="28%" cy="18%" r="70%">
+    <stop offset="0%" stop-color="#27BFC4" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#27BFC4" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="p9" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0v24" fill="none" stroke="#78DDE0" stroke-opacity="0.055" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="640" height="360" fill="url(#g9)"/>
+<rect width="640" height="360" fill="url(#p9)"/>
+<rect width="640" height="360" fill="url(#w9)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="70" y="54" width="500" height="236" rx="2" fill="none" stroke="rgba(241,250,250,0.10)" stroke-width="1.4"/>
+<path d="M70 290L104 54" stroke="#78DDE0" stroke-width="0.8" stroke-opacity="0.13"/>
+<path d="M104 290L138 54" stroke="#78DDE0" stroke-width="0.8" stroke-opacity="0.13"/>
+<path d="M138 290L172 54" stroke="#78DDE0" stroke-width="0.8" stroke-opacity="0.13"/>
+<path d="M172 290L206 54" stroke="#78DDE0" stroke-width="0.8" stroke-opacity="0.13"/>
+<path d="M206 290L240 54" stroke="#78DDE0" stroke-width="0.8" stroke-opacity="0.13"/>
+<path d="M240 290L274 54" stroke="#78DDE0" stroke-width="0.8" stroke-opacity="0.13"/>
+<path d="M274 290L308 54" stroke="#78DDE0" stroke-width="0.8" stroke-opacity="0.13"/>
+<path d="M308 290L342 54" stroke="#78DDE0" stroke-width="0.8" stroke-opacity="0.13"/>
+<path d="M342 290L376 54" stroke="#78DDE0" stroke-width="0.8" stroke-opacity="0.13"/>
+<path d="M376 290L410 54" stroke="#78DDE0" stroke-width="0.8" stroke-opacity="0.13"/>
+<path d="M410 290L444 54" stroke="#78DDE0" stroke-width="0.8" stroke-opacity="0.13"/>
+<path d="M444 290L478 54" stroke="#78DDE0" stroke-width="0.8" stroke-opacity="0.13"/>
+<path d="M478 290L512 54" stroke="#78DDE0" stroke-width="0.8" stroke-opacity="0.13"/>
+<path d="M512 290L546 54" stroke="#78DDE0" stroke-width="0.8" stroke-opacity="0.13"/>
+<path d="M546 290L580 54" stroke="#78DDE0" stroke-width="0.8" stroke-opacity="0.13"/>
+<path d="M70 108h188a18 18 0 0 1 18 18v96a18 18 0 0 0 18 18h236" stroke="#78DDE0" stroke-width="1.8" stroke-dasharray="9 7"/>
+<circle cx="276" cy="178" r="12" fill="none" stroke="#27BFC4" stroke-width="2.0"/>
+<circle cx="276" cy="178" r="34" fill="none" stroke="#27BFC4" stroke-width="1.3"/>
+<circle cx="276" cy="178" r="58" fill="none" stroke="#27BFC4" stroke-width="1.0"/>
+<circle cx="276" cy="178" r="84" fill="none" stroke="#78DDE0" stroke-width="0.9"/>
+<circle cx="276" cy="178" r="4.5" fill="#27BFC4"/>
+<rect x="134" y="102" width="12" height="12" fill="#0C1B1E" stroke="#27BFC4" stroke-width="1.4" transform="rotate(45 140 108)"/>
+<rect x="194" y="102" width="12" height="12" fill="#0C1B1E" stroke="#27BFC4" stroke-width="1.4" transform="rotate(45 200 108)"/>
+<rect x="424" y="234" width="12" height="12" fill="#27BFC4" stroke="#27BFC4" stroke-width="1.4" transform="rotate(45 430 240)"/>
+<path d="M196 262l52 -50" stroke="#78DDE0" stroke-width="0.9" stroke-opacity="0.45"/>
+</g><text x="74" y="272" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.4" fill="#78DDE0" fill-opacity="0.62">SOURCE IDENTIFIED</text><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+</g><text x="74" y="96" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.4" fill="#78DDE0" fill-opacity="0.62">CONCEALED LINE</text><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+</g>
+<text x="34" y="332" font-family="ui-monospace, monospace" font-size="11"
+      letter-spacing="2.2" fill="#78DDE0" fill-opacity="0.5">LEAK DETECTION</text>
+<rect x="0.5" y="0.5" width="639" height="359" fill="none"
+      stroke="#78DDE0" stroke-opacity="0.12"/>
+</svg>

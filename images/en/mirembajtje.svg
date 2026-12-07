@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<defs>
+  <linearGradient id="g10" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#102124"/>
+    <stop offset="100%" stop-color="#081416"/>
+  </linearGradient>
+  <radialGradient id="w10" cx="28%" cy="18%" r="70%">
+    <stop offset="0%" stop-color="#27BFC4" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#27BFC4" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="p10" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0v24" fill="none" stroke="#78DDE0" stroke-opacity="0.055" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="640" height="360" fill="url(#g10)"/>
+<rect width="640" height="360" fill="url(#p10)"/>
+<rect width="640" height="360" fill="url(#w10)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 186L600 186" stroke="rgba(241,250,250,0.20)" stroke-width="1.8"/>
+<rect x="117" y="177" width="18" height="18" fill="#27BFC4" stroke="#27BFC4" stroke-width="1.4" transform="rotate(45 126 186)"/>
+<path d="M126 186L126 128" stroke="rgba(241,250,250,0.10)" stroke-width="1.2"/>
+<path d="M112 112l9 9 17-18" stroke="#27BFC4" stroke-width="1.8"/>
+<circle cx="266" cy="186" r="26" fill="none" stroke="rgba(241,250,250,0.20)" stroke-width="1.5"/>
+<path d="M266 186L280 174" stroke="#27BFC4" stroke-width="1.5"/>
+<path d="M266 160L266 186" stroke="rgba(241,250,250,0.10)" stroke-width="1.0"/>
+<path d="M266 132L266 160" stroke="rgba(241,250,250,0.10)" stroke-width="1.2"/>
+<path d="M252 116l9 9 17-18" stroke="#27BFC4" stroke-width="1.8"/>
+<path d="M396 186v22a16 16 0 0 0 32 0v-12" stroke="rgba(241,250,250,0.20)" stroke-width="1.6"/>
+<path d="M412 186L412 128" stroke="rgba(241,250,250,0.10)" stroke-width="1.2"/>
+<path d="M398 112l9 9 17-18" stroke="#27BFC4" stroke-width="1.8"/>
+<rect x="506" y="150" width="60" height="74" rx="18" fill="none" stroke="rgba(241,250,250,0.20)" stroke-width="1.5"/>
+<path d="M536 150L536 128" stroke="rgba(241,250,250,0.10)" stroke-width="1.2"/>
+<path d="M522 112l9 9 17-18" stroke="#27BFC4" stroke-width="1.8"/>
+<circle cx="126" cy="186" r="3" fill="#27BFC4"/>
+<circle cx="266" cy="186" r="3" fill="#27BFC4"/>
+<circle cx="412" cy="186" r="3" fill="#27BFC4"/>
+<circle cx="536" cy="186" r="3" fill="#27BFC4"/>
+</g><text x="96" y="258" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.4" fill="#78DDE0" fill-opacity="0.62">VALVES</text><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+</g><text x="238" y="258" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.4" fill="#78DDE0" fill-opacity="0.62">PRESSURE</text><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+</g><text x="384" y="258" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.4" fill="#78DDE0" fill-opacity="0.62">TRAP</text><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+</g><text x="500" y="258" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.4" fill="#78DDE0" fill-opacity="0.62">HEATER</text><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+</g>
+<text x="34" y="332" font-family="ui-monospace, monospace" font-size="11"
+      letter-spacing="2.2" fill="#78DDE0" fill-opacity="0.5">MAINTENANCE / CHECKPOINTS</text>
+<rect x="0.5" y="0.5" width="639" height="359" fill="none"
+      stroke="#78DDE0" stroke-opacity="0.12"/>
+</svg>

@@ -7,6 +7,9 @@
    ===================================================================== */
 (function () {
   "use strict";
+  /* ZONE GROUP i18n: Albanian text -> visitor's language (zg/zg-i18n.js) */
+  var zgT = (window.ZGI18N && window.ZGI18N.t) || function (s) { return s; };
+
 
   var CFG = window.ZONE_SANITARY || {};
   var T = CFG.TEXT || {};
@@ -385,6 +388,20 @@
   function preselectService(title) {
     var chips = document.querySelectorAll("#serviceChips .chip");
     var target = String(title).toLowerCase();
+    /* ZONE GROUP i18n: an identical label wins first, then a label contained
+       in the title, then the original first-word match (same in SQ and EN). */
+    for (var x = 0; x < chips.length; x++) {
+      if (chips[x].textContent.toLowerCase() === target) {
+        chips[x].setAttribute("aria-pressed", "true");
+        return;
+      }
+    }
+    for (var y = 0; y < chips.length; y++) {
+      if (target.indexOf(chips[y].textContent.toLowerCase()) !== -1) {
+        chips[y].setAttribute("aria-pressed", "true");
+        return;
+      }
+    }
     for (var i = 0; i < chips.length; i++) {
       var label = chips[i].textContent.toLowerCase();
       var first = label.split(" ")[0];
@@ -462,22 +479,22 @@
 
   function compose(data) {
     var heading = requestType === "servis"
-      ? "Kërkesë për servis — Zone Sanitary Systems"
-      : "Kërkesë për ofertë — Zone Sanitary Systems";
+      ? zgT("Kërkesë për servis — Zone Sanitary Systems")
+      : zgT("Kërkesë për ofertë — Zone Sanitary Systems");
 
     var lines = [
       heading,
       "",
-      "Emri: " + data.name,
-      "Telefoni: " + data.phone
+      zgT("Emri: ") + data.name,
+      zgT("Telefoni: ") + data.phone
     ];
 
-    if (data.place) lines.push("Vendi: " + data.place);
-    if (data.building) lines.push("Objekti: " + data.building);
+    if (data.place) lines.push(zgT("Vendi: ") + data.place);
+    if (data.building) lines.push(zgT("Objekti: ") + data.building);
 
-    lines.push("Shërbimet: " + data.servicesChosen.join(", "));
+    lines.push(zgT("Shërbimet: ") + data.servicesChosen.join(", "));
     lines.push("");
-    lines.push("Përshkrimi:");
+    lines.push(zgT("Përshkrimi:"));
     lines.push(data.message);
 
     return { subject: heading, body: lines.join("\n") };

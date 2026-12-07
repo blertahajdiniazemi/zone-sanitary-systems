@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<defs>
+  <linearGradient id="g5" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#102124"/>
+    <stop offset="100%" stop-color="#081416"/>
+  </linearGradient>
+  <radialGradient id="w5" cx="28%" cy="18%" r="70%">
+    <stop offset="0%" stop-color="#27BFC4" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#27BFC4" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="p5" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0v24" fill="none" stroke="#78DDE0" stroke-opacity="0.055" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="640" height="360" fill="url(#g5)"/>
+<rect width="640" height="360" fill="url(#p5)"/>
+<rect width="640" height="360" fill="url(#w5)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="70" y="62" width="250" height="236" rx="2" fill="none" stroke="rgba(241,250,250,0.10)" stroke-width="1.4"/>
+<path d="M70 62l250 236M160 62l160 152M70 158l250 140" stroke="#78DDE0" stroke-width="0.9" stroke-opacity="0.10"/>
+<rect x="104" y="96" width="182" height="92" rx="4" fill="none" stroke="#27BFC4" stroke-width="1.6"/>
+<path d="M126 118L264 118" stroke="rgba(241,250,250,0.20)" stroke-width="1.2"/>
+<rect x="97" y="135" width="14" height="14" fill="#27BFC4" stroke="#27BFC4" stroke-width="1.4" transform="rotate(45 104 142)"/>
+<path d="M60 142L97 142" stroke="#78DDE0" stroke-width="1.5"/>
+<path d="M256 206h90v14a30 30 0 0 1-30 30h-30a30 30 0 0 1-30-30z" stroke="rgba(241,250,250,0.20)" stroke-width="1.7"/>
+<path d="M260 212L342 212" stroke="rgba(241,250,250,0.10)" stroke-width="1.2"/>
+<path d="M286 188L286 206" stroke="rgba(241,250,250,0.20)" stroke-width="1.4"/>
+<path d="M256 206L256 250" stroke="rgba(241,250,250,0.20)" stroke-width="1.5"/>
+<path d="M404 148h132v8a32 32 0 0 1-32 32h-68a32 32 0 0 1-32-32z" stroke="rgba(241,250,250,0.20)" stroke-width="1.7"/>
+<path d="M470 188L470 226" stroke="rgba(241,250,250,0.20)" stroke-width="1.4"/>
+<path d="M458 226a12 12 0 0 0 24 0v-12" stroke="rgba(241,250,250,0.20)" stroke-width="1.5"/>
+<path d="M470 226L470 292" stroke="rgba(241,250,250,0.20)" stroke-width="1.4"/>
+<path d="M446 148v-22a12 12 0 0 1 12-12h14" stroke="#27BFC4" stroke-width="1.6"/>
+<path d="M40 292L600 292" stroke="rgba(241,250,250,0.10)" stroke-width="1.4"/>
+</g><text x="404" y="264" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.4" fill="#78DDE0" fill-opacity="0.62">WASHBASIN</text><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+</g><text x="256" y="284" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1.4" fill="#78DDE0" fill-opacity="0.62">WC</text><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+</g>
+<text x="34" y="332" font-family="ui-monospace, monospace" font-size="11"
+      letter-spacing="2.2" fill="#78DDE0" fill-opacity="0.5">TOILETS &amp; WASHBASINS / FITTING</text>
+<rect x="0.5" y="0.5" width="639" height="359" fill="none"
+      stroke="#78DDE0" stroke-opacity="0.12"/>
+</svg>
